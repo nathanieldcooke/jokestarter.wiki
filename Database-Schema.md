@@ -56,17 +56,19 @@
 | updatedAt | date.       |
 
 ## Projects
-| name       | type         |
-|------------|--------------|
-| id         | pKey int     |
-| goal       | int          |
-| endDate    | date         |
-| title      | varchar(50)  |
-| summary    | varchar(500) |
-| media      | varchar(500) |
-| categoryId | fKey int     |
-| createdAt  | date         |
-| updatedAt  | date         |
+| name        | type         |
+|-------------|--------------|
+| id          | pKey int     |
+| goal        | int          |
+| endDate     | date         |
+| title       | varchar(50)  |
+| summary     | varchar(500) |
+| video       | varchar(500) |
+| screenShot  | varchar(500) |
+| creatorName | varchar(25)  |
+| categoryId  | fKey int     |
+| createdAt   | date         |
+| updatedAt   | date         |
 
 ## SupportTiers
 | name              | type        |

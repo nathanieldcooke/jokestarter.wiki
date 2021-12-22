@@ -17,7 +17,7 @@ React Routes
   - Header
     - Navbar
   - Body
-    - </main>
+    - main
     - TierTile
     - TierTile
     - TierTile
@@ -31,13 +31,13 @@ React Routes
   - Header
     - Navbar
   - Body
-    - </section>
+    - section
       - ProjectTile
       - ReceiptTierTile
-    - </section>
+    - section
       - ProjectTile
       - ReceiptTierTile
-    - </section>
+    - section
       - ProjectTile
       - ReceiptTierTile
   - Footer

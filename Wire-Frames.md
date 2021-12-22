@@ -21,3 +21,6 @@
 
 ## Project Details: Logged In > Scrolled To Bottom
 ![Alt Text](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/jokes-wires/project-detail-page-logged-in-scrolled.jpg)
+
+## Contributed: Logged In
+![Alt Text](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/jokes-wires/contributed-page.jpg)

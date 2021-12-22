@@ -1,3 +1,9 @@
+## Log in Modal 
+![Alt Text](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/jokes-wires/log-in-modal.jpg)
+
+## Sign up Modal 
+![Alt Text](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/jokes-wires/sign-up-modal.jpg)
+
 ## Splash/Home: Logged Out
 ![Alt Text](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/jokes-wires/logged-out-home.jpg)
 

@@ -28,7 +28,7 @@ Routes that render React Components the user can interact with
 
 List of user stories for each feature and their respective acceptance criteria
 
-## [Wire Frames](https://github.com/nathanieldcooke/jokestarter/wiki)
+## [Wire Frames](https://github.com/nathanieldcooke/jokestarter/wiki/Wire-Frames)
 
 Wire Frame of frontend UI design 
 

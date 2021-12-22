@@ -6,6 +6,8 @@
 | id        | pKey int |
 | userId    | fKey int |
 | projectId | fKey int |
+| createdAt | date     |
+| updatedAt | date     |
 
 ## Bookmarks
 | name      | type     |
@@ -13,6 +15,8 @@
 | id        | pKey int |
 | userId    | fKey int |
 | projectId | fKey int |
+| createdAt | date     |
+| updatedAt | date     |
 
 ## CategoriesToProjects
 | name       | type     |
@@ -20,6 +24,8 @@
 | id         | pKey int |
 | categoryId | fKey int |
 | projectId  | fKey int |
+| createdAt  | date     |
+| updatedAt  | date     |
 
 ## UsersToSupportTiers
 | name          | type     |
@@ -27,6 +33,8 @@
 | id            | pKey int |
 | userId        | fKey int |
 | supportTierId | fKey int |
+| createdAt     | date     |
+| updatedAt     | date     |
 
 ## Users
 | name           | type         |
@@ -35,13 +43,17 @@
 | username       | varchar(50)  |
 | email          | varchar(50)  |
 | hashedPassword | varchar(100) |
+| createdAt      | date         |
+| updatedAt      | date         |
 
 ## Categories 
-| name     | type        |
-|----------|-------------|
-| id       | pKey int    |
-| name     | varchar(25) |
-| loggedIn | boolean     |
+| name      | type        |
+|-----------|-------------|
+| id        | pKey int    |
+| name      | varchar(25) |
+| loggedIn  | boolean     |
+| createdAt | date        |
+| updatedAt | date.       |
 
 ## Projects
 | name       | type         |
@@ -53,6 +65,8 @@
 | summary    | varchar(500) |
 | media      | varchar(500) |
 | categoryId | fKey int     |
+| createdAt  | date         |
+| updatedAt  | date         |
 
 ## SupportTiers
 | name              | type        |
@@ -65,6 +79,8 @@
 | shipsTo           | varchar(50) |
 | amountAvailable   | int         |
 | minPledge         | int         |
+| createdAt         | date        |
+| updatedAt         | date        |
 
 # Schema 
-![db schema](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/db-schema-jokestarter.png)
+![db schema](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/db-schema-jokestarter-v2.png)

@@ -204,7 +204,7 @@ POST '/users/:userId/contributions'
 ```
 
 ## A user can see their contributions and the respective projects
-GET '/users/:userId/bookmarks'
+GET '/users/:userId/contributions'
 
   - Request JSON:
 ```js

@@ -185,3 +185,38 @@ DELETE '/:category/:projectId'
          content: projectId
         }
 ```
+
+# Contributions
+## A user can contribute to projects
+POST '/users/:userId/contributions'
+
+  - Request JSON:
+```js
+        {
+         supportTierId: (number),
+         amountPledged: (number)
+        }
+```
+  - Response JSON:
+```js
+        {
+        }
+```
+
+## A user can see their contributions and the respective projects
+GET '/users/:userId/bookmarks'
+
+  - Request JSON:
+```js
+        {
+         pageNumber: (number),
+        }
+```
+  - Response JSON:
+```js
+        {
+         status: (boolean),
+         errors: (array),
+         content: projects[]
+        }
+```

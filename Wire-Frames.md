@@ -9,3 +9,15 @@
 
 ## Splash/Home: Logged In > Scrolled To Bottom
 ![Alt Text](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/jokes-wires/logged-in-home-scrolled.jpg)
+
+## Project Details: Logged Out
+![Alt Text](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/jokes-wires/project-detail-page-logged-out.jpg)
+
+## Project Details: Logged In
+![Alt Text](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/jokes-wires/project-detail-logged-in.jpg)
+
+## Project Details: Logged Out > Scrolled To Bottom
+![Alt Text](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/jokes-wires/project-detail-page-logged-out-scrolled.jpg)
+
+## Project Details: Logged In > Scrolled To Bottom
+![Alt Text](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/jokes-wires/project-detail-page-logged-in-scrolled.jpg)

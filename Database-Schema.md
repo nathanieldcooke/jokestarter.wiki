@@ -65,3 +65,6 @@
 | shipsTo           | varchar(50) |
 | amountAvailable   | int         |
 | minPledge         | int         |
+
+# Schema 
+![db schema](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/db-schema-jokestarter.png)

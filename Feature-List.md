@@ -5,7 +5,7 @@
     - R: Users can use active sessions to access session specific features
     - U: Users can update(log in) session state
     - U: Users can update(log out) session state
-    - D: Users can delete account
+    - D: 
 
 ## 2. Bookmarks
     - C: Users can add projects of interest to their bookmarks

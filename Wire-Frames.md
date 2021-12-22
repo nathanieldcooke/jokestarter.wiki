@@ -4,6 +4,18 @@
 ## Sign up Modal 
 ![Alt Text](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/jokes-wires/sign-up-modal.jpg)
 
+## Tier Tile: unfocused
+![Alt Text](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/jokes-wires/tier-tile-unfocused.jpg)
+
+## Tier Tile: focused
+![Alt Text](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/jokes-wires/tier-tile-focused.jpg)
+
+## Receipt Tier Tile
+![Alt Text](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/jokes-wires/tier-tile-reciept.jpg)
+
+## Project Tile
+![Alt Text](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/jokes-wires/project-tile.jpg)
+
 ## Splash/Home: Logged Out
 ![Alt Text](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/jokes-wires/logged-out-home.jpg)
 

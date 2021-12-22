@@ -16,7 +16,7 @@ High level overview of the MVC based Application Architecture.
 
 Schema of the PostgresQL database
 
-## [Feature List](https://github.com/nathanieldcooke/jokestarter/wiki)
+## [Feature List](https://github.com/nathanieldcooke/jokestarter/wiki/Feature-List)
 
 List of features found in Jokestarter
 

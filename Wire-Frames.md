@@ -1,20 +1,20 @@
 ## Log in Modal 
-![Alt Text](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/jokes-wires/log-in-modal.jpg)
+<img src="https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/jokes-wires/log-in-modal.jpg" alt="drawing" width="500"/>
 
 ## Sign up Modal 
-![Alt Text](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/jokes-wires/sign-up-modal.jpg)
+<img src="https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/jokes-wires/sign-up-modal.jpg" alt="drawing" width="500"/>
 
 ## Tier Tile: unfocused
-![Alt Text](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/jokes-wires/tier-tile-unfocused.jpg)
+<img src="https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/jokes-wires/tier-tile-unfocused.jpg" alt="drawing" width="500"/>
 
 ## Tier Tile: focused
-![Alt Text](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/jokes-wires/tier-tile-focused.jpg)
+<img src="https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/jokes-wires/tier-tile-focused.jpg" alt="drawing" width="500"/>
 
 ## Receipt Tier Tile
-![Alt Text](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/jokes-wires/tier-tile-reciept.jpg)
+<img src="https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/jokes-wires/tier-tile-reciept.jpg" alt="drawing" width="500"/>
 
 ## Project Tile
-![Alt Text](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/jokes-wires/project-tile.jpg)
+<img src="https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/jokes-wires/project-tile.jpg" alt="drawing" width="500"/>
 
 ## Splash/Home: Logged Out
 ![Alt Text](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/jokes-wires/logged-out-home.jpg)

@@ -12,7 +12,7 @@
   - Footer
     - DeveloperInfo
 
-## Project Details 
+## Project Details Page
 ### '/:category/:projectId'
   - Header
     - Navbar

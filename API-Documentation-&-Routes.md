@@ -136,7 +136,7 @@ DELETE '/users/:userId/bookmarks/:bookmarkId'
 # Projects
 
 ## A user can see projects
-GET '/:category/:pageNumber'
+GET '/projects/:category/page/:pageNumber'
 
   - Request JSON:
 ```js
@@ -153,7 +153,7 @@ GET '/:category/:pageNumber'
 ```
 
 ## A user can see specific project details
-GET '/:category/:projectId'
+GET '/projects/:category/:projectId'
 
   - Request JSON:
 ```js
@@ -170,7 +170,7 @@ GET '/:category/:projectId'
 ```
 
 ## A user can remove visibility of projects
-DELETE '/:category/:projectId'
+DELETE '/projects/:projectId'
 
   - Request JSON:
 ```js

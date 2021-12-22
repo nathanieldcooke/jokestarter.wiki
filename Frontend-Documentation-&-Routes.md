@@ -1,4 +1,4 @@
-React Routes
+# React Routes and Components
 
 ## Splash/Home Page 
 ### '/:category'

@@ -16,6 +16,7 @@
 ## 3. Projects
     - C: 
     - R: Users can see projects
+    - R: Users can see a specific projects details
     - U:
     - D: Users can remove visibility of projects they don’t want to see.
 

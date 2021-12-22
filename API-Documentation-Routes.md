@@ -61,3 +61,22 @@ POST '/users/login'
                }
         }
 ```
+
+## A user can update(log out) session
+POST '/users/logout/:id'
+
+  - Request JSON:
+```js
+        {
+        }
+```
+  - Response JSON:
+```js
+        {
+         status: (boolean),
+         errors: (array),
+         user: { userId: (null), 
+                 username: (null)
+               }
+        }
+```

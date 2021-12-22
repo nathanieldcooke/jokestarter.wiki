@@ -12,7 +12,7 @@ API routes that return JSON, which will be used by the frontend for interacting 
 
 High level overview of the MVC based Application Architecture.
 
-## [Database Schema](https://github.com/nathanieldcooke/jokestarter/wiki)
+## [Database Schema](https://github.com/nathanieldcooke/jokestarter/wiki/Database-Schema)
 
 Schema of the PostgresQL database
 

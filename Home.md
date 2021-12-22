@@ -24,7 +24,7 @@ List of features found in Jokestarter
 
 Routes that render React Components the user can interact with
 
-## [User Stories](https://github.com/nathanieldcooke/jokestarter/wiki) 
+## [User Stories](https://github.com/nathanieldcooke/jokestarter/wiki/User-Stories) 
 
 List of user stories for each feature and their respective acceptance criteria
 

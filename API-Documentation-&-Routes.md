@@ -42,7 +42,7 @@ POST '/users/demo'
 ```
 
 ## A user can update(log in) session
-POST '/users/login'
+PUT '/users/login'
 
   - Request JSON:
 ```js
@@ -63,7 +63,7 @@ POST '/users/login'
 ```
 
 ## A user can update(log out) session
-POST '/users/logout/:id'
+PUT '/users/logout/:id'
 
   - Request JSON:
 ```js
@@ -78,5 +78,57 @@ POST '/users/logout/:id'
          user: { userId: (null), 
                  username: (null)
                }
+        }
+```
+# Bookmarks
+
+## A user can add projects to their bookmarks
+POST '/users/:userId/bookmarks/:projectId'
+
+  - Request JSON:
+```js
+        {
+        }
+```
+  - Response JSON:
+```js
+        {
+         status: (boolean),
+         errors: (array),
+        }
+```
+
+## A user can see projects in their bookmarks
+GET '/users/:userId/bookmarks'
+
+  - Request JSON:
+```js
+        {
+         pageNumber: (number),
+        }
+```
+  - Response JSON:
+```js
+        {
+         status: (boolean),
+         errors: (array),
+         content: projects[]
+        }
+```
+
+## A user can delete projects from their bookmarks
+DELETE '/users/:userId/bookmarks/:bookmarkId'
+
+  - Request JSON:
+```js
+        {
+        }
+```
+  - Response JSON:
+```js
+        {
+         status: (boolean),
+         errors: (array),
+         content: bookmarkId
         }
 ```

@@ -132,3 +132,56 @@ DELETE '/users/:userId/bookmarks/:bookmarkId'
          content: bookmarkId
         }
 ```
+
+# Projects
+
+## A user can see projects
+GET '/:category/:pageNumber'
+
+  - Request JSON:
+```js
+        {
+        }
+```
+  - Response JSON:
+```js
+        {
+         status: (boolean),
+         errors: (array),
+         content: projects[]
+        }
+```
+
+## A user can see specific project details
+GET '/:category/:projectId'
+
+  - Request JSON:
+```js
+        {
+        }
+```
+  - Response JSON:
+```js
+        {
+         status: (boolean),
+         errors: (array),
+         content: projectDetails
+        }
+```
+
+## A user can remove visibility of projects
+DELETE '/:category/:projectId'
+
+  - Request JSON:
+```js
+        {
+        }
+```
+  - Response JSON:
+```js
+        {
+         status: (boolean),
+         errors: (array),
+         content: projectId
+        }
+```

@@ -5,11 +5,7 @@
   - Header
     - Navbar
   - Main
-    - Switch
-      - Route
-        - Projects
-      - Route
-        - Contributions
+    - Projects
   - Footer
     - DeveloperInfo
 
@@ -18,28 +14,15 @@
   - Header
     - Navbar
   - Main
-    - main
-    - TierTile
-    - TierTile
-    - TierTile
-    - TierTile
-    ...
+    - ProjectDetails
   - Footer
     - DeveloperInfo
 
 ## Contributed Page 
-### '/contributed'
+### '/contributions/page/:pageNumber'
   - Header
     - Navbar
   - Main
-    - section
-      - ProjectTile
-      - ReceiptTierTile
-    - section
-      - ProjectTile
-      - ReceiptTierTile
-    - section
-      - ProjectTile
-      - ReceiptTierTile
+    - Contributions
   - Footer
     - DeveloperInfo

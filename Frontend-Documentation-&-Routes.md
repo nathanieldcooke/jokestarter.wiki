@@ -1,14 +1,15 @@
 # React Routes and Components
 
 ## Splash/Home Page 
-### '/:category'
+### '/category/:categoryName/page/:pageNumber'
   - Header
     - Navbar
   - Main
-    - ProjectTile
-    - ProjectTile
-    - ProjectTile
-    - ProjectTile
+    - Switch
+      - Route
+        - Projects
+      - Route
+        - Contributions
   - Footer
     - DeveloperInfo
 

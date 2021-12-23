@@ -10,7 +10,7 @@
     - DeveloperInfo
 
 ## Project Details Page
-### 'category/:category/project/:projectId'
+### '/category/:category/project/:projectId'
   - Header
     - Navbar
   - Main

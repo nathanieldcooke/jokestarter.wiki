@@ -1,6 +1,6 @@
 # Profile
 ## A user can create(sign up) for a new account
-POST '/users/signup'
+POST '/api/users/signup'
 
   - Request JSON:
 ```js
@@ -23,7 +23,7 @@ POST '/users/signup'
 ```
 
 ## A user can use demo profile to experience website
-PUT '/users/demo'
+PUT '/api/users/demo'
 
   - Request JSON:
 ```js
@@ -42,7 +42,7 @@ PUT '/users/demo'
 ```
 
 ## A user can update(log in) session
-PUT '/users/login'
+PUT '/api/users/login'
 
   - Request JSON:
 ```js
@@ -63,7 +63,7 @@ PUT '/users/login'
 ```
 
 ## A user can update(log out) session
-PUT '/users/logout/:id'
+PUT '/api/users/logout/:id'
 
   - Request JSON:
 ```js
@@ -83,7 +83,7 @@ PUT '/users/logout/:id'
 # Bookmarks
 
 ## A user can add projects to their bookmarks
-POST '/users/:userId/bookmarks/:projectId'
+POST '/api/users/:userId/bookmarks/:projectId'
 
   - Request JSON:
 ```js
@@ -99,7 +99,7 @@ POST '/users/:userId/bookmarks/:projectId'
 ```
 
 ## A user can see projects in their bookmarks
-GET '/users/:userId/bookmarks'
+GET '/api/users/:userId/bookmarks'
 
   - Request JSON:
 ```js
@@ -117,7 +117,7 @@ GET '/users/:userId/bookmarks'
 ```
 
 ## A user can delete projects from their bookmarks
-DELETE '/users/:userId/bookmarks/:bookmarkId'
+DELETE '/api/users/:userId/bookmarks/:bookmarkId'
 
   - Request JSON:
 ```js
@@ -136,7 +136,7 @@ DELETE '/users/:userId/bookmarks/:bookmarkId'
 # Projects
 
 ## A user can see projects
-GET '/projects/:category/page/:pageNumber'
+GET '/api/projects/:category/page/:pageNumber'
 
   - Request JSON:
 ```js
@@ -153,7 +153,7 @@ GET '/projects/:category/page/:pageNumber'
 ```
 
 ## A user can see specific project details
-GET '/projects/:category/:projectId'
+GET '/api/projects/:category/:projectId'
 
   - Request JSON:
 ```js
@@ -170,7 +170,7 @@ GET '/projects/:category/:projectId'
 ```
 
 ## A user can remove visibility of projects
-DELETE '/projects/:projectId'
+DELETE '/api/projects/:projectId'
 
   - Request JSON:
 ```js
@@ -188,7 +188,7 @@ DELETE '/projects/:projectId'
 
 # Contributions
 ## A user can contribute to projects
-POST '/users/:userId/contributions'
+POST '/api/users/:userId/contributions'
 
   - Request JSON:
 ```js
@@ -204,7 +204,7 @@ POST '/users/:userId/contributions'
 ```
 
 ## A user can see their contributions and the respective projects
-GET '/users/:userId/contributions'
+GET '/api/users/:userId/contributions'
 
   - Request JSON:
 ```js

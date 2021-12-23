@@ -20,7 +20,7 @@ Schema of the PostgresQL database
 
 List of features found in Jokestarter
 
-## [Frontend Documentation & Routes](https://github.com/nathanieldcooke/jokestarter/wiki)
+## [Frontend Documentation & Routes](https://github.com/nathanieldcooke/jokestarter/wiki/Frontend-Documentation-&-Routes)
 
 Routes that render React Components the user can interact with
 
@@ -31,7 +31,3 @@ List of user stories for each feature and their respective acceptance criteria
 ## [Wire Frames](https://github.com/nathanieldcooke/jokestarter/wiki/Wire-Frames)
 
 Wire Frame of frontend UI design 
-
-## [README](https://github.com/nathanieldcooke/jokestarter/wiki)
-
-README.MD is a single source reference to all data found in wiki

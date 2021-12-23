@@ -23,7 +23,7 @@ POST '/users/signup'
 ```
 
 ## A user can use demo profile to experience website
-POST '/users/demo'
+PUT '/users/demo'
 
   - Request JSON:
 ```js

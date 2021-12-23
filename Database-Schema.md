@@ -33,6 +33,7 @@
 | id            | pKey int |
 | userId        | fKey int |
 | supportTierId | fKey int |
+| amountPledged | int      |
 | createdAt     | date     |
 | updatedAt     | date     |
 

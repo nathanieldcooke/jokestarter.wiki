@@ -43,7 +43,7 @@
 | id             | pKey int     |
 | username       | varchar(50)  |
 | email          | varchar(50)  |
-| hashedPassword | varchar(100) |
+| hashedPassword | varchar(60) |
 | createdAt      | date         |
 | updatedAt      | date         |
 

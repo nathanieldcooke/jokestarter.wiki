@@ -4,11 +4,11 @@
 
 Jokestarter, is a human driven, crowd-sourcing platform. Allowing average everyday people, to bring to the market, the greatest products from the hit tv show Impractical Jokers. 
 
-## [API Documentation & Routes](https://github.com/nathanieldcooke/jokestarter/wiki)
+## [API Documentation & Routes](https://github.com/nathanieldcooke/jokestarter/wiki/API-Documentation-&-Routes)
 
 API routes that return JSON, which will be used by the frontend for interacting with the database from the backend
 
-## [Application Architecture](https://github.com/nathanieldcooke/jokestarter/wiki)
+## [Application Architecture](https://github.com/nathanieldcooke/jokestarter/wiki/Application-Architecture)
 
 High level overview of the MVC based Application Architecture.
 

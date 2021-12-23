@@ -4,7 +4,7 @@
 ### '/:category'
   - Header
     - Navbar
-  - Body
+  - Main
     - ProjectTile
     - ProjectTile
     - ProjectTile
@@ -16,7 +16,7 @@
 ### '/:category/:projectId'
   - Header
     - Navbar
-  - Body
+  - Main
     - main
     - TierTile
     - TierTile
@@ -30,7 +30,7 @@
 ### '/contributed'
   - Header
     - Navbar
-  - Body
+  - Main
     - section
       - ProjectTile
       - ReceiptTierTile

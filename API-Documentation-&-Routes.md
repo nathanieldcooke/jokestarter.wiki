@@ -80,6 +80,25 @@ PUT '/api/users/logout/:id'
                }
         }
 ```
+
+## A user can restore prior active session
+GET '/api/users/profile'
+
+  - Request JSON:
+```js
+        {
+        }
+```
+  - Response JSON:
+```js
+        {
+         status: (boolean),
+         errors: (array),
+         user: { userId: (string|null), 
+                 username: (string|null)
+               }
+        }
+```
 # Bookmarks
 
 ## A user can add projects to their bookmarks

@@ -18,15 +18,6 @@
 | createdAt | date     |
 | updatedAt | date     |
 
-## CategoriesToProjects (Will be removed from here and schema)
-| name       | type     |
-|------------|----------|
-| id         | pKey int |
-| categoryId | fKey int |
-| projectId  | fKey int |
-| createdAt  | date     |
-| updatedAt  | date     |
-
 ## UsersToSupportTiers
 | name          | type     |
 |---------------|----------|

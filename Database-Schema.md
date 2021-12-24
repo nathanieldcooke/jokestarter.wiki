@@ -72,18 +72,18 @@
 | updatedAt   | date         |
 
 ## SupportTiers
-| name              | type        |
-|-------------------|-------------|
-| id                | pKey int    |
-| projectId         | fKey int    |
-| name              | varchar(50) |
-| summary           | text(1000)  |
-| estimatedDelivery | date        |
-| shipsTo           | varchar(50) |
-| amountAvailable   | int         |
-| minPledge         | int         |
-| createdAt         | date        |
-| updatedAt         | date        |
+| name              | type         |
+|-------------------|--------------|
+| id                | pKey int     |
+| projectId         | fKey int     |
+| name              | varchar(50)  |
+| summary           | varchar(1000)|
+| estimatedDelivery | date         |
+| shipsTo           | varchar(50)  |
+| amountAvailable   | int          |
+| minPledge         | int          |
+| createdAt         | date         |
+| updatedAt         | date         |
 
 # Schema 
 ![db schema](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/db-schema-jokestarter-v2.png)

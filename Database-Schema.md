@@ -18,7 +18,7 @@
 | createdAt | date     |
 | updatedAt | date     |
 
-## CategoriesToProjects
+## CategoriesToProjects (Will be removed from here and schema)
 | name       | type     |
 |------------|----------|
 | id         | pKey int |

@@ -86,4 +86,4 @@
 | updatedAt         | date         |
 
 # Schema 
-
+![db schema](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/db-schema-jokestarter-v2.png)

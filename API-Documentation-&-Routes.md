@@ -172,7 +172,7 @@ GET '/api/projects/:category/page/:pageNumber'
 ```
 
 ## A user can see specific project details
-GET '/api/projects/:category/:projectId'
+GET '/api/projects/:projectId'
 
   - Request JSON:
 ```js

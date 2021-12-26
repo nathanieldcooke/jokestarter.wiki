@@ -1,6 +1,6 @@
 # Welcome to Jokestarter
 
-# [LIVE](https://github.com/nathanieldcooke/jokestarter/wiki)
+# [LIVE](https://joke-starter.herokuapp.com/)
 
 Jokestarter, is a human driven, crowd-sourcing platform. Allowing average everyday people, to bring to the market, the greatest products from the hit tv show Impractical Jokers. 
 

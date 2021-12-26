@@ -118,7 +118,7 @@ POST '/api/users/:userId/bookmarks/:projectId'
 ```
 
 ## A user can see projects in their bookmarks
-GET '/api/users/:userId/bookmarks'
+GET '/api/users/:userId/bookmarks/page/:pageNumber'
 
   - Request JSON:
 ```js

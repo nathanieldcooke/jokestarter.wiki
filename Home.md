@@ -1,7 +1,6 @@
 # Welcome to Jokestarter
 
 # <a href="https://joke-starter.herokuapp.com/" target="_blank">LIVE</a>
-<a href="https://joke-starter.herokuapp.com/" target="_blank" rel="noopener"><span>Example Text</span> </a>
 
 Jokestarter, is a human driven, crowd-sourcing platform. Allowing average everyday people, to bring to the market, the greatest products from the hit tv show Impractical Jokers. 
 

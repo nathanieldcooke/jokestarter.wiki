@@ -107,6 +107,7 @@ POST '/api/users/:userId/bookmarks/:projectId'
   - Request JSON:
 ```js
         {
+        bookmarked: (boolean)
         }
 ```
   - Response JSON:

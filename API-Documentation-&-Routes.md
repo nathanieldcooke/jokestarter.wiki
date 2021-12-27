@@ -190,7 +190,7 @@ GET '/api/projects/:projectId'
 ```
 
 ## A user can remove visibility of projects
-DELETE '/api/projects/:projectId'
+DELETE '/api/users/:userId/hide-project/:projectId'
 
   - Request JSON:
 ```js

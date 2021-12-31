@@ -1,30 +1,33 @@
-# MVC 
+# **Application Architecture**
+
 ## Model
-  - PostgresQL
+  - PostgreSQL
   - Stripe API
 ## View
-  - React frontend 
+  - React Frontend 
 ## Controller
   - Local Express API, working in tandem with Redux
 
 ![Alt Text](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/views/mvc-example.gif)
 
-## Jokestarter Technologies Mapped to MVC Architecture 
 
-### Example of what the below Data Flow Diagram demonstrates in relation to MVC design:
+## **Jokestarter Technologies mapped to MVC Architecture**
+---
 
-1. The user clicks a category on the Projects(Splash/Home) view
+### Example of what Data Flow Diagram demonstrates in relation to MVC design:
 
-2. The category click triggers a Thunk Action with the Redux store slice of state related to Projects
+1. The user clicks a category on the `Projects` (Splash/Home) view.
 
-3. The Thunk make a fetch that hits the projects router on the express server. 
+2. The category click triggers a thunk action in the Redux store's slice of state that is related to `Projects`.
 
-4. The projects route grabs from the Model(database), projects relevant to the category that was selected.
+3. The thunk action makes a fetch that hits the `Projects` router in the Express server. 
 
-5. The projects route returns the retrieved projects
+4. The `Projects` route grabs projects from the Model (database) that is relevant to the category that was selected.
 
-6. The Redux store updates to the new projects. 
+5. The `Projects` route returns the retrieved projects.
 
-7. The Projects view that is listening to the redux store projects slice of state, re-renders, which is triggered by the store update. 
+6. The Redux store state is updated with the new projects. 
 
-![Alt Text](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/jokes-wires/jokes-app-arch.jpg)
+7. The `Projects` view re-renders when it is triggered by the Redux store update. 
+
+![MVC Diagram](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/jokes-wires/jokes-app-arch.jpg)

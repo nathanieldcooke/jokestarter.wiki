@@ -1,5 +1,3 @@
-# **Application Architecture**
-
 ## Model
   - PostgreSQL
   - Stripe API

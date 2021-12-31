@@ -1,242 +1,247 @@
-# Profile
-## A user can create(sign up) for a new account
-POST '/api/users/signup'
+This website uses the following API routes to dynamically update the page.
+
+## **Profile**
+- `POST /api/users/signup` - A user can create (i.e. sign up) a new account. 
 
   - Request JSON:
-```js
-        {
-         username: (string),
-         email: (string),
-         password: (string),
-         confirmPassword: (string)
-        }
-```
-  - Response JSON:
-```js
-        {
-         status: (boolean),
-         errors: (array),
-         user: { userId: (number), 
-                 username: (string)
-               }
-        }
-```
+  ```js
+    {
+      username: (string),
+      email: (string),
+      password: (string),
+      confirmPassword: (string)
+    }
+  ```
 
-## A user can use demo profile to experience website
-PUT '/api/users/demo'
+  - Response JSON:
+  ```js
+    {
+      status: (boolean),
+      errors: (array),
+      user: { 
+              userId: (number), 
+              username: (string)
+            }
+    }
+  ```
+
+- `PUT /api/users/demo` - A user can use a demo profile to experience the website.
 
   - Request JSON:
-```js
-        {
-        }
-```
+  ```js
+    {
+      // No data required for request body
+    }
+  ```
   - Response JSON:
-```js
-        {
-         status: (boolean),
-         errors: (array),
-         user: { userId: (number), 
-                 username: (string)
-               }
-        }
-```
+  ```js
+    {
+      status: (boolean),
+      errors: (array),
+      user: { 
+              userId: (number), 
+              username: (string)
+            }
+    }
+  ```
 
-## A user can update(log in) session
-PUT '/api/users/login'
+- `PUT /api/users/login` - A user can update (i.e. log in) the session.
 
   - Request JSON:
-```js
-        {
-         credential: (string),
-         password: (string),
-        }
-```
+  ```js
+    {
+      credential: (string),
+      password: (string)
+    }
+  ```
   - Response JSON:
-```js
-        {
-         status: (boolean),
-         errors: (array),
-         user: { userId: (number), 
-                 username: (string)
-               }
-        }
-```
+  ```js
+    {
+      status: (boolean),
+      errors: (array),
+      user: { 
+              userId: (number), 
+              username: (string)
+            }
+    }
+  ```
 
-## A user can update(log out) session
-PUT '/api/users/logout/:id'
+- `PUT /api/users/logout/:id` - A user can update (i.e. log out) the session.
 
   - Request JSON:
-```js
-        {
-        }
-```
+  ```js
+    {
+      // No data required for request body
+    }
+  ```
   - Response JSON:
-```js
-        {
-         status: (boolean),
-         errors: (array),
-         user: { userId: (null), 
-                 username: (null)
-               }
-        }
-```
+  ```js
+    {
+      status: (boolean),
+      errors: (array),
+      user: { 
+              userId: (null), 
+              username: (null)
+            }
+    }
+  ```
 
-## A user can restore prior active session
-GET '/api/users/profile'
+- `GET /api/users/profile` - A user can restore prior active session.
 
   - Request JSON:
-```js
-        {
-        }
-```
+  ```js
+    {
+      // No data required for request body
+    }
+  ```
   - Response JSON:
-```js
-        {
-         status: (boolean),
-         errors: (array),
-         user: { userId: (string|null), 
-                 username: (string|null)
-               }
-        }
-```
-# Bookmarks
+  ```js
+    {
+      status: (boolean),
+      errors: (array),
+      user: { 
+              userId: (string|null), 
+              username: (string|null)
+            }
+    }
+  ```
 
-## A user can add projects to their bookmarks
-POST '/api/users/:userId/bookmarks/:projectId'
+## **Bookmarks**
+
+- `POST /api/users/:userId/bookmarks/:projectId` - A user can add projects to their bookmarks.
 
   - Request JSON:
-```js
-        {
-        bookmarked: (boolean)
-        }
-```
+  ```js
+    {
+      bookmarked: (boolean)
+    }
+  ```
   - Response JSON:
-```js
-        {
-         status: (boolean),
-         errors: (array),
-        }
-```
+  ```js
+    {
+      status: (boolean),
+      errors: (array)
+    }
+  ```
 
-## A user can see projects in their bookmarks
-GET '/api/users/:userId/bookmarks/page/:pageNumber'
+- `GET /api/users/:userId/bookmarks/page/:pageNumber` - A user can view projects in their bookmarks.
 
   - Request JSON:
-```js
-        {
-         pageNumber: (number),
-        }
-```
+  ```js
+    {
+      pageNumber: (number)
+    }
+  ```
   - Response JSON:
-```js
-        {
-         status: (boolean),
-         errors: (array),
-         content: projects[]
-        }
-```
+  ```js
+    {
+      status: (boolean),
+      errors: (array),
+      content: projects[]
+    }
+  ```
 
-## A user can delete projects from their bookmarks
-DELETE '/api/users/:userId/bookmarks/:bookmarkId'
+- `DELETE /api/users/:userId/bookmarks/:bookmarkId` - A user can remove projects from their bookmarks.
 
   - Request JSON:
-```js
-        {
-        }
-```
+  ```js
+    {
+      // No data required for request body
+    }
+  ```
   - Response JSON:
-```js
-        {
-         status: (boolean),
-         errors: (array),
-         content: bookmarkId
-        }
-```
+  ```js
+    {
+      status: (boolean),
+      errors: (array),
+      content: bookmarkId
+    }
+  ```
 
-# Projects
+## **Projects**
 
-## A user can see projects
-GET '/api/projects/:category/page/:pageNumber'
+- `GET /api/projects/:category/page/:pageNumber` - A user can view projects.
 
   - Request JSON:
-```js
-        {
-        }
-```
+  ```js
+    {
+      // No data required for request body
+    }
+  ```
   - Response JSON:
-```js
-        {
-         status: (boolean),
-         errors: (array),
-         content: projects[]
-        }
-```
+  ```js
+    {
+      status: (boolean),
+      errors: (array),
+      content: projects[]
+    }
+  ```
 
-## A user can see specific project details
-GET '/api/projects/:projectId'
+- `GET /api/projects/:projectId` - A user can view a specific project and its details.
 
   - Request JSON:
-```js
-        {
-        }
-```
+  ```js
+    {
+      // No data required for request body
+    }
+  ```
   - Response JSON:
-```js
-        {
-         status: (boolean),
-         errors: (array),
-         content: projectDetails
-        }
-```
+  ```js
+    {
+      status: (boolean),
+      errors: (array),
+      content: projectDetails
+    }
+  ```
 
-## A user can remove visibility of projects
-DELETE '/api/users/:userId/hide-project/:projectId'
+- `DELETE /api/users/:userId/hide-project/:projectId` - A user can delete the visibility of a project.
 
   - Request JSON:
-```js
-        {
-        }
-```
+  ```js
+    {
+      // No data required for request body
+    }
+  ```
   - Response JSON:
-```js
-        {
-         status: (boolean),
-         errors: (array),
-         content: projectId
-        }
-```
+  ```js
+    {
+      status: (boolean),
+      errors: (array),
+      content: projectId
+    }
+  ```
 
-# Contributions
-## A user can contribute to projects
-POST '/api/users/:userId/contributions'
+## **Contributions**
+
+- `POST /api/users/:userId/contributions` - A user can contribute to projects.
 
   - Request JSON:
-```js
-        {
-         supportTierId: (number),
-         amountPledged: (number)
-        }
-```
+  ```js
+    {
+      supportTierId: (number),
+      amountPledged: (number)
+    }
+  ```
   - Response JSON:
-```js
-        {
-        }
-```
+  ```js
+    {
+      url: (string)
+    }
+  ```
 
-## A user can see their contributions and the respective projects
-GET '/api/users/:userId/contributions'
+- `GET /api/users/:userId/contributions` - A user can view their contributions and the related projects.
 
   - Request JSON:
-```js
-        {
-         pageNumber: (number),
-        }
-```
+  ```js
+    {
+      pageNumber: (number)
+    }
+  ```
   - Response JSON:
-```js
-        {
-         status: (boolean),
-         errors: (array),
-         content: projects[]
-        }
-```
+  ```js
+    {
+      status: (boolean),
+      errors: (array),
+      content: projects[]
+    }
+  ```

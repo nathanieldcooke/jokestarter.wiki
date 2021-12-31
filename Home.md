@@ -1,33 +1,31 @@
-# Welcome to Jokestarter
+# **Welcome to Jokestarter!**
 
-# <a href="https://joke-starter.herokuapp.com/" target="_blank">LIVE</a>
+_**[Jokestarter](https://joke-starter.herokuapp.com/)**_ is a human driven, crowd-sourcing platform that allows any average people to bring to the market the greatest products from the hit TV show, _Impractical Jokers_. 
 
-Jokestarter, is a human driven, crowd-sourcing platform. Allowing average everyday people, to bring to the market, the greatest products from the hit tv show Impractical Jokers. 
+## **[API Documentation & Routes](https://github.com/nathanieldcooke/jokestarter/wiki/API-Documentation-&-Routes)**
 
-## [API Documentation & Routes](https://github.com/nathanieldcooke/jokestarter/wiki/API-Documentation-&-Routes)
+API routes return JSON that will be used by the frontend to interact with the database from the backend.
 
-API routes that return JSON, which will be used by the frontend for interacting with the database from the backend
+## **[Application Architecture](https://github.com/nathanieldcooke/jokestarter/wiki/Application-Architecture)**
 
-## [Application Architecture](https://github.com/nathanieldcooke/jokestarter/wiki/Application-Architecture)
+High level overview of the MVC-based Application Architecture.
 
-High level overview of the MVC based Application Architecture.
+## **[Database Schema](https://github.com/nathanieldcooke/jokestarter/wiki/Database-Schema)**
 
-## [Database Schema](https://github.com/nathanieldcooke/jokestarter/wiki/Database-Schema)
+Schema of the PostgreSQL database.
 
-Schema of the PostgresQL database
+## **[Feature List](https://github.com/nathanieldcooke/jokestarter/wiki/Feature-List)**
 
-## [Feature List](https://github.com/nathanieldcooke/jokestarter/wiki/Feature-List)
+List of features found in Jokestarter.
 
-List of features found in Jokestarter
+## **[Frontend Documentation & Routes](https://github.com/nathanieldcooke/jokestarter/wiki/Frontend-Documentation-&-Routes)**
 
-## [Frontend Documentation & Routes](https://github.com/nathanieldcooke/jokestarter/wiki/Frontend-Documentation-&-Routes)
+Routes that render React Components that the user interact with.
 
-Routes that render React Components the user can interact with
+## **[User Stories](https://github.com/nathanieldcooke/jokestarter/wiki/User-Stories)**
 
-## [User Stories](https://github.com/nathanieldcooke/jokestarter/wiki/User-Stories) 
+List of user stories for each feature and its respective acceptance criteria.
 
-List of user stories for each feature and their respective acceptance criteria
+## **[Wire Frames](https://github.com/nathanieldcooke/jokestarter/wiki/Wire-Frames)**
 
-## [Wire Frames](https://github.com/nathanieldcooke/jokestarter/wiki/Wire-Frames)
-
-Wire Frame of frontend UI design 
+Wire frames for frontend UI design.

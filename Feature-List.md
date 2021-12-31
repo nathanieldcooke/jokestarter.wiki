@@ -1,27 +1,25 @@
-# MVP list
-
 ## 1. Profile
-    - C: Users can create(sign up) for new account
-    - R: Users can use active sessions to access session specific features
-    - U: Users can update(log in) session state
-    - U: Users can update(log out) session state
+    - C: Users can create (i.e. sign up) for a new account.
+    - R: Users can use active sessions to access specific features.
+    - U: Users can update (i.e. log in) session state.
+    - U: Users can update (i.e. log out) session state.
     - D: 
 
 ## 2. Bookmarks
-    - C: Users can add projects of interest to their bookmarks
-    - R: Users can see projects of interest in their bookmarks
+    - C: Users can add projects of interest to their bookmarks.
+    - R: Users can view projects of interest in their bookmarks.
     - U: 
-    - D: Users can remove projects of interest from their bookmarks
+    - D: Users can remove projects of interest from their bookmarks.
 
 ## 3. Projects
     - C: 
-    - R: Users can see projects
-    - R: Users can see a specific projects details
+    - R: Users can view projects.
+    - R: Users can view a specific project details.
     - U:
     - D: Users can remove visibility of projects they don’t want to see.
 
 ## 4. Contributions
-    - C: Users can contribute to projects 
-    - R: Users can see contributions they’ve made
+    - C: Users can add contributions to projects.
+    - R: Users can view contributions they created.
     - U:
     - D: 

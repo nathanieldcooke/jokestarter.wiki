@@ -1,6 +1,6 @@
 # **Welcome to Jokestarter!**
 
-_**[Jokestarter](https://joke-starter.herokuapp.com/)**_ is a human driven, crowd-sourcing platform that allows average people to bring to the market the greatest products from the hit TV show, _Impractical Jokers_. 
+_**[Jokestarter](https://joke-starter.herokuapp.com/)**_ is a human driven, crowd-sourcing platform that allows people to bring to the market the greatest products from the hit TV show, _Impractical Jokers_. 
 
 ## **[API Documentation & Routes](https://github.com/nathanieldcooke/jokestarter/wiki/API-Documentation-&-Routes)**
 

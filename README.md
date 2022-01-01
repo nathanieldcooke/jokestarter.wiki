@@ -23,8 +23,7 @@ _**[Jokestarter](https://joke-starter.herokuapp.com/)**_ is a human driven, crow
     - <type>Icon '@mui/icons-material/GitHub'
     - Pagination '@mui/material'
     - LinearProgress '@mui/material/LinearProgress'
-    - Snackbar '@mui/material/Snackbar'
-    - MuiALert '@mui/material/Alert'
+    - Snackbar '@mui/material/Snackbar', MuiALert '@mui/material/Alert'
   - An example of a reusable component that you have created and used in the app.
     - ProjectTile is one example of a custom component that is used throughout the application. 
       - The component can be found in src/frontend/src/Contributions and src/frontend/src/Projects

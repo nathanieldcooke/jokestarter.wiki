@@ -31,7 +31,7 @@ _**[Jokestarter](https://joke-starter.herokuapp.com/)**_ is a human driven, crow
 
 ## Views
 - Projects
-![Gif of interacting with products on jokestarter](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/projects.gif)
+![Gif of interacting with products on jokestarter](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/projects-small.gif)
 
 - Profile
 

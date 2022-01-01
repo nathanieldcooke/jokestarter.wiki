@@ -28,3 +28,13 @@ _**[Jokestarter](https://joke-starter.herokuapp.com/)**_ is a human driven, crow
 - ### An example of a reusable component that you have created and used in the app.
   - ProjectTile is one example of a custom component that is used throughout the application. 
     - The component can be found in src/frontend/Contributions.tsx and src/frontend/Projects.tsx 
+
+## Views
+- Projects
+![Gif of interacting with products on jokestarter](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/projects.gif)
+
+- Profile
+
+- Bookmarks
+
+- Contributions

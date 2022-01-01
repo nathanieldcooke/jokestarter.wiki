@@ -46,6 +46,6 @@ _**[Jokestarter](https://joke-starter.herokuapp.com/)**_ is a human driven, crow
 
   - Note: test API key requirements to simulate making successful payment
     - Card Number: 4242 4242 4242 4242
-    - Expiration Date: <any future date> (i.e. 04/27)
+    - Expiration Date: any future date (i.e. 04/27)
 
 <img src="https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/contributions.gif" alt="drawing" width="900"/>

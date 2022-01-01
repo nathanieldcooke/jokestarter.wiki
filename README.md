@@ -90,11 +90,11 @@ _**[Jokestarter](https://joke-starter.herokuapp.com/)**_ is a human driven, crow
   - git clone or download the project [repo](https://github.com/nathanieldcooke/jokestarter)
   - create a .env file based the .env example
     - This will involve creating an account with the [Stripe API](https://stripe.com/docs), in-order to generate the API key for payment processing.
-  - cd REPO_NAME/dist/backend run `npm install`
-  - cd REPO_NAME/dist/frontend run `npm install` 
-  - cd REPO_NAME/dist/backend run `npm start`
+  - `cd REPO_NAME/dist/backend` run `npm install`
+  - `cd REPO_NAME/dist/frontend` run `npm install` 
+  - `cd REPO_NAME/dist/backend` run `npm start`
     - this will start the backend server
-  - cd REPO_NAME/dist/frontend run `npm start`
+  - `cd REPO_NAME/dist/frontend` run `npm start`
     - this will start the frontend server 
 
 ## **Notable Design Decisions**
@@ -108,7 +108,7 @@ Going beyond what has been noted in the project [Wiki](https://github.com/nathan
   - Generating and Seeding a unique demo user, upon `DEMO` button click
     - Giving future users the ability to experience the website un-inhibited by prior user interactions.
 
-    <img src="https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/design/demo-user.png" alt="drawing" width="900"/>
+    <img src="https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/design/demo-user-2.png" alt="drawing" width="900"/>
 
   - Minimalist router design
     - After recognizing the components needed to achieve the functionality of the site. I aimed to simplify and consolidate routes, using the wildcards of `:categoryName` and `:pageNumber` in the route path.

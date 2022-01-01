@@ -30,8 +30,9 @@ _**[Jokestarter](https://joke-starter.herokuapp.com/)**_ is a human driven, crow
     - The component can be found in src/frontend/Contributions.tsx and src/frontend/Projects.tsx 
 
 ## Views
-- Projects
-![Gif of interacting with products on jokestarter](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/projects-small.gif)
+- ### Projects
+
+![Gif of interacting with products on jokestarter](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/projects-s.gif)
 
 - Profile
 

@@ -2,7 +2,7 @@
 
 _**[Jokestarter](https://joke-starter.herokuapp.com/)**_ is a human driven, crowd-sourcing platform that allows people to bring to the market the greatest products from the hit TV show, _Impractical Jokers_. 
 
-## Meeting Project Requirements
+## **Meeting Project Requirements**
 
 - ### Use a modern JS Library/Framework like React, Angular, etc. We suggest using React.js
   - The jokestarter application uses React for the frontend.
@@ -29,7 +29,7 @@ _**[Jokestarter](https://joke-starter.herokuapp.com/)**_ is a human driven, crow
   - ProjectTile is one example of a custom component that is used throughout the application. 
     - The component can be found in src/frontend/Contributions.tsx and src/frontend/Projects.tsx 
 
-## Views
+## **Views**
 - ### Projects
 
 <img src="https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/projects-s.gif" alt="drawing" width="900"/>

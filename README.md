@@ -17,7 +17,7 @@ _**[Jokestarter](https://joke-starter.herokuapp.com/)**_ is a human driven, crow
     - further details on the mapping of the architecture to the application can be found in the Wiki/**[Application Architecture](https://github.com/nathanieldcooke/jokestarter/wiki/Application-Architecture)**
 - ### Integration of a third party RESTful API
   - The jokestarter application uses the Stripe API to process payments
-    - Note: The current state of the app uses a test key, further details on how to make payments can be found below. 
+    - Note: The current state of the app uses a test key, further details on how to make payments can be found [below](#cont). 
 - ### Usage of at least 5 UI components from the material-ui/@core library.
   - Modal '@mui/material/Modal'
   - <type>Icon '@mui/icons-material/GitHub'
@@ -42,6 +42,10 @@ _**[Jokestarter](https://joke-starter.herokuapp.com/)**_ is a human driven, crow
 
 <img src="https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/bookmark-s.gif" alt="drawing" width="900"/>
 
-- ### Contributions
+- ### Contributions <a name="cont"></a>
+
+  - Note: test API key requirements to simulate making successful payment
+    - Card Number: 4242 4242 4242 4242
+    - Expiration Date: <any future date> (i.e. 04/27)
 
 <img src="https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/contributions.gif" alt="drawing" width="900"/>

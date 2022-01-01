@@ -87,5 +87,15 @@ _**[Jokestarter](https://joke-starter.herokuapp.com/)**_ is a human driven, crow
   <img src="https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/contributions.gif" alt="drawing" width="900"/>
 
 ## **Installation & Getting Started**
+  - git clone or download the project [repo](https://github.com/nathanieldcooke/jokestarter)
+  - create a .env file based the .env example
+    - This will involve creating an account with the [Stripe API](https://stripe.com/docs), in-order to generate the API key for payment processing.
+  - cd REPO_NAME/dist/backend run `npm install`
+  - cd REPO_NAME/dist/frontend run `npm install` 
+  - cd REPO_NAME/dist/backend run `npm start`
+    - this will start the backend server
+  - cd REPO_NAME/dist/frontend run `npm start`
+    - this will start the frontend server 
 
-## **Notable Design Decision**
+## **Notable Design Decisions**
+ 

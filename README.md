@@ -100,4 +100,6 @@ _**[Jokestarter](https://joke-starter.herokuapp.com/)**_ is a human driven, crow
 ## **Notable Design Decisions**
 Going beyond what has been noted in the project [Wiki](https://github.com/nathanieldcooke/jokestarter/wiki), here are a few additional design decisions that were made. 
 
+  - Separation and Vertical Orientation of route helper-functions
+    - As to keep the router files uncluttered with non-router specific code. Functions used to aggregate data for specific router actions, has been abstracted away to the vertically organized file `routeDataAggregators`, where the helper functions are exported.
  

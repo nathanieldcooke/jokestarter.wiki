@@ -30,34 +30,41 @@ _**[Jokestarter](https://joke-starter.herokuapp.com/)**_ is a human driven, crow
 
   6. Usage of at least 5 UI components from the material-ui/@core library.
 
-    - Modal '@mui/material/Modal'
-      <img src="https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/material/modal.png" alt="drawing" width="200"/>
+  - Modal '@mui/material/Modal'
 
-    - <type>Icon '@mui/icons-material/GitHub'
+    <img src="https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/material/modal.png" alt="drawing" width="200"/>
 
+  - <type>Icon '@mui/icons-material/GitHub'
+
+    ```
       - Bookmark 
       - Dislike Thumb
       - Github
       - Folder
       - LinkedIn
+    ```
 
-    - Pagination '@mui/material'
-      <img src="https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/material/pageination.png" alt="drawing" width="200"/>
+  - Pagination '@mui/material'
 
-    - LinearProgress '@mui/material/LinearProgress'
-      <img src="https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/material/LinearProgress.png" alt="drawing" width="200"/>
+    <img src="https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/material/pageination.png" alt="drawing" width="200"/>
 
-    - Snackbar '@mui/material/Snackbar' & MuiALert '@mui/material/Alert'
-      <img src="https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/material/snack-bar.png" alt="drawing" width="200"/>
+  - LinearProgress '@mui/material/LinearProgress'
 
-    - Button '@material-ui/core/Button'
+    <img src="https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/material/LinearProgress.png" alt="drawing" width="200"/>
 
-      - LOG IN
+  - Snackbar '@mui/material/Snackbar' & MuiALert '@mui/material/Alert'
+
+    <img src="https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/material/snack-bar.png" alt="drawing" width="200"/>
+
+  - Button '@material-ui/core/Button'
+
+   ```- LOG IN
       - DEMO
       - SIGN UP
       - BACK THIS PROJECT
       - BOOKMARK
       - CONTINUE
+   ```
 
   7. An example of a reusable component that you have created and used in the app.
 

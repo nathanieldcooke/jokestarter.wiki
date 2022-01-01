@@ -91,3 +91,7 @@ _**[Jokestarter](https://joke-starter.herokuapp.com/)**_ is a human driven, crow
       - Expiration Date: any future date (i.e. 04/27)
 
   <img src="https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/contributions.gif" alt="drawing" width="900"/>
+
+## **Installation & Getting Started**
+
+## **Notable Design Decision**

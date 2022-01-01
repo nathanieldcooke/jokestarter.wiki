@@ -102,4 +102,7 @@ Going beyond what has been noted in the project [Wiki](https://github.com/nathan
 
   - Separation and Vertical Orientation of route helper-functions
     - As to keep the router files uncluttered with non-router specific code. Functions used to aggregate data for specific router actions, has been abstracted away to the vertically organized file `routeDataAggregators`, where the helper functions are exported.
+
+  - Generating and Seeding a unique demo user, upon "Demo" button click
+    - Giving future users the ability to experience the website un-inhibited by prior user interactions.
  

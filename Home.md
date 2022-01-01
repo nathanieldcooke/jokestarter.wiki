@@ -22,6 +22,10 @@ List of features found in Jokestarter.
 
 Routes that render React Components that the user interact with.
 
+## **[README](https://github.com/nathanieldcooke/jokestarter/wiki/README)**
+
+Summary of project in relation to the project specifications paper. 
+
 ## **[User Stories](https://github.com/nathanieldcooke/jokestarter/wiki/User-Stories)**
 
 List of user stories for each feature and its respective acceptance criteria.

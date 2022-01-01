@@ -1,4 +1,4 @@
-![db schema](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/db-schema-jokestarter-v3.png)
+![db schema](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/db-v3-2.png)
 
 ## `Users`
 | name           | type         |

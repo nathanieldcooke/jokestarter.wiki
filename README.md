@@ -98,4 +98,6 @@ _**[Jokestarter](https://joke-starter.herokuapp.com/)**_ is a human driven, crow
     - this will start the frontend server 
 
 ## **Notable Design Decisions**
+Going beyond what has been noted in the project [Wiki](https://github.com/nathanieldcooke/jokestarter/wiki), here are a few additional design decisions that were made. 
+
  

@@ -28,4 +28,4 @@
 
 7. The `Projects` view re-renders when it is triggered by the Redux store update. 
 
-![MVC Diagram](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/jokes-wires/jokes-app-arch.jpg)
+![MVC Diagram](https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/app-arch-v3-2.jpg)

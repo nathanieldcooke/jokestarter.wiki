@@ -4,48 +4,48 @@ _**[Jokestarter](https://joke-starter.herokuapp.com/)**_ is a human driven, crow
 
 ## **Meeting Project Requirements**
 
-- ### Use a modern JS Library/Framework like React, Angular, etc. We suggest using React.js
-  - The jokestarter application uses React for the frontend.
-- ### Create an application that can be interacted with in a minimum of three different ways by the user. 
-  - The jokestarter application consist of 4 features; user profile, projects, bookmarks, and contributions 
-    - further details on these features can be found in the Wiki/**[Feature List](https://github.com/nathanieldcooke/jokestarter/wiki/Feature-List)** and the Wiki/**[User Stories](https://github.com/nathanieldcooke/jokestarter/wiki/User-Stories)**
-- ### Integration with a backend service developed by you, integrated with a PostgreSQL database, with CRUD (create, read, update, delete) operations.
-  - The jokestarter application uses a custom made API, that utilizes the sequelize ORM to interact with the PostgrSQL database, in-order to perform CRUD operations for the 4 site features.
-    - further details on the API and CRUD functionality can be found in the Wiki/**[API Documentation & Routes](https://github.com/nathanieldcooke/jokestarter/wiki/API-Documentation-&-Routes)** and the Wiki/**[Application Architecture](https://github.com/nathanieldcooke/jokestarter/wiki/Application-Architecture)**
-- ### The usage of a specified architectural pattern (MVC, MVP, MVVM, etc.)
-  - The jokestarter application is designed with an MVC architecture.
-    - further details on the mapping of the architecture to the application can be found in the Wiki/**[Application Architecture](https://github.com/nathanieldcooke/jokestarter/wiki/Application-Architecture)**
-- ### Integration of a third party RESTful API
-  - The jokestarter application uses the Stripe API to process payments
-    - Note: The current state of the app uses a test key, further details on how to make payments can be found [below](#cont). 
-- ### Usage of at least 5 UI components from the material-ui/@core library.
-  - Modal '@mui/material/Modal'
-  - <type>Icon '@mui/icons-material/GitHub'
-  - Pagination '@mui/material'
-  - LinearProgress '@mui/material/LinearProgress'
-  - Snackbar '@mui/material/Snackbar'
-  - MuiALert '@mui/material/Alert'
-- ### An example of a reusable component that you have created and used in the app.
-  - ProjectTile is one example of a custom component that is used throughout the application. 
-    - The component can be found in src/frontend/Contributions.tsx and src/frontend/Projects.tsx 
+  - ### Use a modern JS Library/Framework like React, Angular, etc. We suggest using React.js
+    - The jokestarter application uses React for the frontend.
+  - ### Create an application that can be interacted with in a minimum of three different ways by the user. 
+    - The jokestarter application consist of 4 features; user profile, projects, bookmarks, and contributions 
+      - further details on these features can be found in the Wiki/**[Feature List](https://github.com/nathanieldcooke/jokestarter/wiki/Feature-List)** and the Wiki/**[User Stories](https://github.com/nathanieldcooke/jokestarter/wiki/User-Stories)**
+  - ### Integration with a backend service developed by you, integrated with a PostgreSQL database, with CRUD (create, read, update, delete) operations.
+    - The jokestarter application uses a custom made API, that utilizes the sequelize ORM to interact with the PostgrSQL database, in-order to perform CRUD operations for the 4 site features.
+      - further details on the API and CRUD functionality can be found in the Wiki/**[API Documentation & Routes](https://github.com/nathanieldcooke/jokestarter/wiki/API-Documentation-&-Routes)** and the Wiki/**[Application Architecture](https://github.com/nathanieldcooke/jokestarter/wiki/Application-Architecture)**
+  - ### The usage of a specified architectural pattern (MVC, MVP, MVVM, etc.)
+    - The jokestarter application is designed with an MVC architecture.
+      - further details on the mapping of the architecture to the application can be found in the Wiki/**[Application Architecture](https://github.com/nathanieldcooke/jokestarter/wiki/Application-Architecture)**
+  - ### Integration of a third party RESTful API
+    - The jokestarter application uses the Stripe API to process payments
+      - Note: The current state of the app uses a test key, further details on how to make payments can be found [below](#cont). 
+  - ### Usage of at least 5 UI components from the material-ui/@core library.
+    - Modal '@mui/material/Modal'
+    - <type>Icon '@mui/icons-material/GitHub'
+    - Pagination '@mui/material'
+    - LinearProgress '@mui/material/LinearProgress'
+    - Snackbar '@mui/material/Snackbar'
+    - MuiALert '@mui/material/Alert'
+  - ### An example of a reusable component that you have created and used in the app.
+    - ProjectTile is one example of a custom component that is used throughout the application. 
+      - The component can be found in src/frontend/Contributions.tsx and src/frontend/Projects.tsx 
 
 ## **Views**
-- ### Projects
+  - ### Projects
 
-<img src="https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/projects-s.gif" alt="drawing" width="900"/>
+  <img src="https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/projects-s.gif" alt="drawing" width="900"/>
 
-- ### Profile
+  - ### Profile
 
-<img src="https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/profile.gif" alt="drawing" width="900"/>
+  <img src="https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/profile.gif" alt="drawing" width="900"/>
 
-- ### Bookmarks
+  - ### Bookmarks
 
-<img src="https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/bookmark-s.gif" alt="drawing" width="900"/>
+  <img src="https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/bookmark-s.gif" alt="drawing" width="900"/>
 
-- ### Contributions <a name="cont"></a>
+  - ### Contributions <a name="cont"></a>
 
-  - Note: test API key requirements to simulate making successful payment
-    - Card Number: 4242 4242 4242 4242
-    - Expiration Date: any future date (i.e. 04/27)
+    - Note: test API key requirements to simulate making successful payment
+      - Card Number: 4242 4242 4242 4242
+      - Expiration Date: any future date (i.e. 04/27)
 
-<img src="https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/contributions.gif" alt="drawing" width="900"/>
+  <img src="https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/contributions.gif" alt="drawing" width="900"/>

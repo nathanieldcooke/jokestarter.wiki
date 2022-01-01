@@ -38,6 +38,8 @@ _**[Jokestarter](https://joke-starter.herokuapp.com/)**_ is a human driven, crow
 
 <img src="https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/profile.gif" alt="drawing" width="900"/>
 
-- Bookmarks
+- ### Bookmarks
+
+<img src="https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/bookmark-s.gif" alt="drawing" width="900"/>
 
 - Contributions

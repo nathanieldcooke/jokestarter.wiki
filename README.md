@@ -65,7 +65,7 @@ _**[Jokestarter](https://joke-starter.herokuapp.com/)**_ is a human driven, crow
     - ProjectTile is one example of a custom component that is used throughout the application. 
       - The component can be found in src/frontend/src/Contributions and src/frontend/src/Projects
 
-## **Views**
+## **Page Views**
   - ### Projects
 
   <img src="https://nathanielcookesairbnblite.s3.us-east-2.amazonaws.com/projects-s.gif" alt="drawing" width="900"/>

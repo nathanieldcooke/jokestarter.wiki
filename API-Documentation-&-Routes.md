@@ -108,7 +108,7 @@ This website uses the following API routes to dynamically update the page.
 
 ## **Bookmarks**
 
-- `POST /api/users/:userId/bookmarks/:projectId` - A user can add projects to their bookmarks.
+- `PUT /api/users/:userId/bookmarks/:projectId` - A user can add projects to their bookmarks.
 
   - Request JSON:
   ```js
@@ -119,29 +119,11 @@ This website uses the following API routes to dynamically update the page.
   - Response JSON:
   ```js
     {
-      status: (boolean),
-      errors: (array)
+      projectId: (number)
     }
   ```
 
 - `GET /api/users/:userId/bookmarks/page/:pageNumber` - A user can view projects in their bookmarks.
-
-  - Request JSON:
-  ```js
-    {
-      pageNumber: (number)
-    }
-  ```
-  - Response JSON:
-  ```js
-    {
-      status: (boolean),
-      errors: (array),
-      content: projects[]
-    }
-  ```
-
-- `DELETE /api/users/:userId/bookmarks/:bookmarkId` - A user can remove projects from their bookmarks.
 
   - Request JSON:
   ```js
@@ -152,9 +134,7 @@ This website uses the following API routes to dynamically update the page.
   - Response JSON:
   ```js
     {
-      status: (boolean),
-      errors: (array),
-      content: bookmarkId
+      projects: (IProjects[])
     }
   ```
 
@@ -171,9 +151,7 @@ This website uses the following API routes to dynamically update the page.
   - Response JSON:
   ```js
     {
-      status: (boolean),
-      errors: (array),
-      content: projects[]
+      projects: (IProjects[])
     }
   ```
 
@@ -188,9 +166,7 @@ This website uses the following API routes to dynamically update the page.
   - Response JSON:
   ```js
     {
-      status: (boolean),
-      errors: (array),
-      content: projectDetails
+      project: (IProject)
     }
   ```
 
@@ -205,9 +181,7 @@ This website uses the following API routes to dynamically update the page.
   - Response JSON:
   ```js
     {
-      status: (boolean),
-      errors: (array),
-      content: projectId
+      message: 'success'
     }
   ```
 

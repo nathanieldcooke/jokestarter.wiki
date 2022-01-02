@@ -3,23 +3,23 @@
     - R: Users can use active sessions to access specific features.
     - U: Users can update (i.e. log in) session state.
     - U: Users can update (i.e. log out) session state.
-    - D: 
+    - D: N/A
 
 ## 2. Bookmarks
     - C: Users can add projects of interest to their bookmarks.
     - R: Users can view projects of interest in their bookmarks.
-    - U: 
+    - U: N/A
     - D: Users can remove projects of interest from their bookmarks.
 
 ## 3. Projects
-    - C: 
+    - C: N/A
     - R: Users can view projects.
     - R: Users can view a specific project details.
-    - U:
+    - U: N/A
     - D: Users can remove visibility of projects they don’t want to see.
 
 ## 4. Contributions
     - C: Users can add contributions to projects.
     - R: Users can view contributions they created.
-    - U:
-    - D: 
+    - U: N/A
+    - D: N/A

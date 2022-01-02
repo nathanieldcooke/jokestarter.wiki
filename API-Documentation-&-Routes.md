@@ -221,3 +221,49 @@ This website uses the following API routes to dynamically update the page.
       }[])
     }
   ```
+
+## Typescript Interfaces Used in JSON
+
+ ```
+ IProjects = {
+    id:number
+    screenShot:string
+    title:string
+    summary:string
+    imgAlt:string
+    creatorName:string
+    percentFunded:number
+    pageNums:number
+    bookmarked:boolean
+}
+ ```
+
+ ```
+ IProject = {
+    id:number
+    goal:number|null
+    screenShot:string|undefined
+    imgAlt:string|null
+    videoSrc:string|undefined
+    title:string|null
+    summary:string|null
+    creatorName:string|null
+    fundsCollected:number|null
+    percentFunded:number
+    numOfBackers:number
+    supportTiers:ISupportTier[]
+    daysToGo:number
+    bookmarked:boolean
+}
+ ```
+
+ ```
+ IReceipt = {
+    amountPledged:number|null
+    nameOfTier:string|null
+    summaryOfTier:string|null
+    etaDelivery:string|null
+    shipsTo:string|null
+}
+ ```
+

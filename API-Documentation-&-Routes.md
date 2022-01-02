@@ -17,9 +17,9 @@ This website uses the following API routes to dynamically update the page.
   ```js
     {
       status: (boolean),
-      errors: (array),
+      errors: (string[]),
       user: { 
-              userId: (number), 
+              id: (number), 
               username: (string)
             }
     }
@@ -37,9 +37,9 @@ This website uses the following API routes to dynamically update the page.
   ```js
     {
       status: (boolean),
-      errors: (array),
+      errors: (string[]),
       user: { 
-              userId: (number), 
+              id: (number), 
               username: (string)
             }
     }
@@ -58,15 +58,15 @@ This website uses the following API routes to dynamically update the page.
   ```js
     {
       status: (boolean),
-      errors: (array),
+      errors: (string[]),
       user: { 
-              userId: (number), 
+              id: (number), 
               username: (string)
             }
     }
   ```
 
-- `PUT /api/users/logout/:id` - A user can update (i.e. log out) the session.
+- `PUT /api/users/logout` - A user can update (i.e. log out) the session.
 
   - Request JSON:
   ```js
@@ -78,9 +78,9 @@ This website uses the following API routes to dynamically update the page.
   ```js
     {
       status: (boolean),
-      errors: (array),
+      errors: (string[]),
       user: { 
-              userId: (null), 
+              id: (null), 
               username: (null)
             }
     }
@@ -98,9 +98,9 @@ This website uses the following API routes to dynamically update the page.
   ```js
     {
       status: (boolean),
-      errors: (array),
+      errors: (string[]),
       user: { 
-              userId: (string|null), 
+              id: (number|null), 
               username: (string|null)
             }
     }

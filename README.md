@@ -100,13 +100,30 @@ ___
       - the name_of_user and password can be whatever you want, just be sure to take note of them for later steps. 
     - exit the psql shell `\q` 
   - `cd` into `jokestarter/dist/backend` and create a `.env` file based on the `.env.example` file.
-    - ❗️❗️❗️ **IF DB STEPS ARE ADDED ABOVE, I suggest adding this line -->** This will involve setting up the database locally based on the steps above to properly setup `DB_USERNAME`, `DB_PASSWORD`, `DB_DATABASE`, `DB_HOST` environment variables. ❗️❗️❗️ 
-    - ❗️❗️❗️ **Maybe explain how to generate a UUID for the JWT_SECRET or mention it can also be random string** I think the point of having a detailed installation guide is for any level programmer or even a non-tech person can at least have an understanding how to set this up. In a form of this README file, Recruiters/Interviewers would want to see how can you explain/simplify something technical and complicated that even a non-tech person can understand. If that makes sense ❗️❗️❗️
+    - `PORT=5000`
+      - You can make the `PORT` anything that's available, generally `3000` and `5000` are popular options and `3000` is taken by the react app.
+    - `DB_USERNAME=<name_of_user>`
+      - this will be the name of the user you set-up in earlier `psql`
+    - `DB_PASSWORD=<password>`
+      - this will be the name of the user you set-up in earlier `psql`
+    - `DB_DATABASE=<db_name>`
+      - `<db_name>` can be set equal to whatever name you want for the applications database. 
+    - `DB_HOST=<db_host>`
+      - `<db_host>` is generally set to `localhost`
+    - `JWT_SECRET=<string>`
+      - the secret can be as simple a string as `password` for local demo purposes, production deployment should have a much stronger secret. [UUID](https://www.npmjs.com/package/uuid) is a great way to generate a strong secret. 
     - This will involve creating an account with the [Stripe API](https://stripe.com/docs), in order to generate the API key for payment processing.
-  - `cd` into `dist/backend`, run `npm install`, run `npm start`.
-    - This will install all backend dependencies and start the backend server.
-  - On a separate terminal, `cd` into `dist/frontend`, run `npm install`, and run `npm start`. 
-    - This will install all frontend dependencies and start the frontend server.
+  - `cd` into `dist/backend`, run:  
+    - `npm install` 
+    - `npx dotenv sequelize-cli db:create` 
+    - `npx dotenv sequelize-cli db:migrate` 
+    - `npx dotenv sequelize-cli db:seed:all`
+    - `npm start`
+      - This will install all backend dependencies, set-up the database, and start the backend server.
+  - On a separate terminal, `cd` into `dist/frontend` run:  
+    - `npm install`
+    - `npm start`. 
+      - This will install all frontend dependencies and start the frontend server.
 
 ## **Notable Design Decisions**
 ___

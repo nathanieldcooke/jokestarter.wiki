@@ -193,7 +193,8 @@ This website uses the following API routes to dynamically update the page.
   ```js
     {
       supportTierId: (number),
-      amountPledged: (number)
+      amountPledged: (number),
+      curr_url: (string)
     }
   ```
   - Response JSON:
@@ -203,19 +204,20 @@ This website uses the following API routes to dynamically update the page.
     }
   ```
 
-- `GET /api/users/:userId/contributions` - A user can view their contributions and the related projects.
+- `GET /api/users/:userId/contributions/page/:pageNumber` - A user can view their contributions and the related projects.
 
   - Request JSON:
   ```js
     {
-      pageNumber: (number)
+      // No data required for request body
     }
   ```
   - Response JSON:
   ```js
     {
-      status: (boolean),
-      errors: (array),
-      content: projects[]
+      contributions: ({
+        receiptTile:IReceipt, 
+        projectTile:IProjects
+      }[])
     }
   ```

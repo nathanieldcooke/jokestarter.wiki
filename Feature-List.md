@@ -8,8 +8,8 @@
 ## 2. Bookmarks
     - C: Users can add projects of interest to their bookmarks.
     - R: Users can view projects of interest in their bookmarks.
-    - U: Users can remove projects of interest from their bookmarks.
-    - D:
+    - U: 
+    - D: Users can remove projects of interest from their bookmarks.
 
 ## 3. Projects
     - C: 

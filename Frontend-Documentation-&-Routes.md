@@ -12,7 +12,7 @@
 - Header
   - Navbar
 - Main
-  - ProjectDetails
+  - Project
 - Footer
   - DeveloperInfo
 

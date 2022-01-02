@@ -222,7 +222,7 @@ This website uses the following API routes to dynamically update the page.
     }
   ```
 
-## Typescript Interfaces Used in JSON
+## Typescript Interfaces used in JSON
 
  ```
  IProjects = {

@@ -64,7 +64,7 @@ ___
 
   7. An example of a reusable component that you have created and used in the app.  
     - `ProjectTile` is one example of a custom component that is used throughout the application. 
-      - The ProjectTile.tsx component can be see, being used by both the Contributions.tsx and Projects.tsx components.
+      - The `ProjectTile.tsx` component can be see, being used by both the `Contributions.tsx` and `Projects.tsx` components.
 
 ## **Page Views**
 ___
